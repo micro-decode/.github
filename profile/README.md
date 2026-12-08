@@ -112,11 +112,11 @@ An **on-demand skilled-services marketplace** for Bangladesh. Customers book nea
 ---
 
 ### 5. **StatPriv**
-**Repositories**: [`statpriv`](https://github.com/micro-decode/statpriv) · [`statpriv-pro`](https://github.com/micro-decode/statpriv-pro) · [`statpriv-theme`](https://github.com/micro-decode/statpriv-theme) · [`statpriv-license-server`](https://github.com/micro-decode/statpriv-license-server) · [`statpriv-support`](https://github.com/micro-decode/statpriv-support)  
+**Repositories**: [`statpriv`](https://github.com/micro-decode/statpriv) · [`statpriv-pro`](https://github.com/micro-decode/statpriv-pro) · [`statpriv-theme`](https://github.com/micro-decode/statpriv-theme) · [`statpriv-app-theme`](https://github.com/micro-decode/statpriv-app-theme) · [`statpriv-license-server`](https://github.com/micro-decode/statpriv-license-server) · [`statpriv-support`](https://github.com/micro-decode/statpriv-support)  
 **Status**: Active Development  
 **Language**: PHP (WordPress Plugin + Theme)
 
-A **self-hosted, privacy-first WordPress & WooCommerce analytics suite** for tracking user behavior, conversions, and shop performance — all data stays in the site's own database. Built on a **freemium model**: a free core plugin, a PRO plugin for advanced analytics and enterprise integrations, a marketing/landing theme, a self-hosted license server (WCSL-compatible, driven by WooCommerce Subscriptions), and a support helpdesk plugin.
+A **self-hosted, privacy-first WordPress & WooCommerce analytics suite** for tracking user behavior, conversions, and shop performance — all data stays in the site's own database. Built on a **freemium model**: a free core plugin, a PRO plugin for advanced analytics and enterprise integrations, a marketing/landing theme (statpriv.com), an app theme for the store and customer area (app.statpriv.com: checkout, My Account, licences and support), a self-hosted license server (WCSL-compatible, driven by WooCommerce Subscriptions), and a support helpdesk plugin.
 
 **Features**:
 - User behavior tracking
@@ -125,7 +125,8 @@ A **self-hosted, privacy-first WordPress & WooCommerce analytics suite** for tra
 - REST API for integrations
 - PRO features for advanced analytics
 - Security-hardened with input sanitization, output escaping, and nonce verification
-- **StatPriv Support** — every Contact us message becomes a ticket (e.g. `SP-1042`) worked in wp-admin by least-privilege Support Agent / Manager roles; customers follow up through a signed private link or My Account → Support; attachments, saved replies, email notifications and response-time reports
+- **StatPriv App** (app.statpriv.com) — pricing buttons on statpriv.com open checkout with the chosen plan in the cart; accounts are created at checkout; My Account shows orders, subscriptions, licence keys and support requests; older PRO builds' licence calls to statpriv.com are forwarded there
+- **StatPriv Support** — every Contact us message becomes a ticket (e.g. `SP-1042`) worked in wp-admin by least-privilege Support Agent / Manager roles; customers follow up through a signed private link, My Account → Support or the `[statpriv_support_portal]` shortcode on any page; attachments, saved replies, email notifications and response-time reports
 
 **Architecture**:
 - PSR-4 autoloading with service container
@@ -207,7 +208,7 @@ We welcome contributions! Each repository has its own contribution guidelines. S
 Each repository includes detailed documentation:
 
 - **SkillHub**: Local development setup, seed data, API docs
-- **StatPriv**: PHP architecture, plugin/theme structure, freemium design, licensing server, support plugin PRD and build guide
+- **StatPriv**: PHP architecture, plugin/theme structure, freemium design, licensing server, app site (checkout and customer area), support plugin PRD and build guide (`npm run build:zip` in every repo)
 - **Neeurn**: Setup guide, operations runbook, specs, architecture decisions
 - **Neeurn Marketing**: Content, pricing, deploy and browser-check guide
 - **Neeurn Staff Console**: Architecture, security controls and self-review, deploy guide
