@@ -163,12 +163,12 @@ A **unified education data platform for Bangladesh**: one shared backend and one
 
 ---
 
-### 7. **SmartPay – Paddle for WooCommerce**
-**Repository**: [`wp-smartpay-woo`](https://github.com/micro-decode/wp-smartpay-woo) (private)  
+### 7. **StatPriv – Paddle for WooCommerce**
+**Repository**: [`statpriv-paddle-woo`](https://github.com/micro-decode/statpriv-paddle-woo) (private)  
 **Status**: Active Development  
 **Language**: PHP (WordPress / WooCommerce plugin)
 
-A **Paddle Billing payment gateway for WooCommerce** — the WooCommerce counterpart of SmartPay's Paddle for Easy Digital Downloads. Paddle sells as merchant of record (tax, invoices, chargebacks); the store keeps WooCommerce orders and subscriptions in step.
+A **Paddle Billing payment gateway for WooCommerce** — the WooCommerce counterpart of our Paddle for Easy Digital Downloads plugin. Paddle sells as merchant of record (tax, invoices, chargebacks); the store keeps WooCommerce orders and subscriptions in step.
 
 **Key Features**:
 - One-time and subscription payments (WooCommerce Subscriptions); Paddle charges renewals and each one becomes a paid renewal order
@@ -178,7 +178,7 @@ A **Paddle Billing payment gateway for WooCommerce** — the WooCommerce counter
 - Paddle invoices and customer portal (update card) in My Account; classic and block checkout; HPOS
 - WPCS-clean, unit and end-to-end tests, `npm run build:zip`
 
-[👉 Explore SmartPay for WooCommerce →](https://github.com/micro-decode/wp-smartpay-woo)
+[👉 Explore StatPriv Paddle for WooCommerce →](https://github.com/micro-decode/statpriv-paddle-woo)
 
 ---
 
@@ -232,7 +232,7 @@ Each repository includes detailed documentation:
 - **Neeurn**: Setup guide, operations runbook, specs, architecture decisions
 - **Neeurn Marketing**: Content, pricing, deploy and browser-check guide
 - **Neeurn Staff Console**: Architecture, security controls and self-review, deploy guide
-- **SmartPay for WooCommerce**: research and plan (Paddle facts, event map, acceptance criteria), build guide, tests
+- **StatPriv Paddle for WooCommerce**: research and plan (Paddle facts, event map, acceptance criteria), build guide, tests
 - **Shiksha Sutro**: Docker setup, requirement traceability, runbook, OpenAPI spec, analytics plan
 
 ---
@@ -277,6 +277,6 @@ Please refer to individual repositories for their specific licenses.
 
 **Built with ❤️ by the Micro-Decode Team**
 
-[GitHub Organization](https://github.com/micro-decode) · [SkillHub](https://github.com/micro-decode/skillhub-platform) · [StatPriv](https://github.com/micro-decode/statpriv) · [StatPriv Support](https://github.com/micro-decode/statpriv-support) · [Neeurn](https://github.com/micro-decode/autonomous-execution) · [neeurn.com](https://github.com/micro-decode/fastautonomi-marketing) · [Staff Console](https://github.com/micro-decode/neeurn-admin) · [Shiksha Sutro](https://github.com/micro-decode/student-management) · [SmartPay for WooCommerce](https://github.com/micro-decode/wp-smartpay-woo)
+[GitHub Organization](https://github.com/micro-decode) · [SkillHub](https://github.com/micro-decode/skillhub-platform) · [StatPriv](https://github.com/micro-decode/statpriv) · [StatPriv Support](https://github.com/micro-decode/statpriv-support) · [Neeurn](https://github.com/micro-decode/autonomous-execution) · [neeurn.com](https://github.com/micro-decode/fastautonomi-marketing) · [Staff Console](https://github.com/micro-decode/neeurn-admin) · [Shiksha Sutro](https://github.com/micro-decode/student-management) · [StatPriv Paddle for WooCommerce](https://github.com/micro-decode/statpriv-paddle-woo)
 
 </div>
