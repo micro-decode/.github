@@ -163,12 +163,32 @@ A **unified education data platform for Bangladesh**: one shared backend and one
 
 ---
 
+### 7. **SmartPay – Paddle for WooCommerce**
+**Repository**: [`wp-smartpay-woo`](https://github.com/micro-decode/wp-smartpay-woo) (private)  
+**Status**: Active Development  
+**Language**: PHP (WordPress / WooCommerce plugin)
+
+A **Paddle Billing payment gateway for WooCommerce** — the WooCommerce counterpart of SmartPay's Paddle for Easy Digital Downloads. Paddle sells as merchant of record (tax, invoices, chargebacks); the store keeps WooCommerce orders and subscriptions in step.
+
+**Key Features**:
+- One-time and subscription payments (WooCommerce Subscriptions); Paddle charges renewals and each one becomes a paid renewal order
+- Exact WooCommerce totals in Paddle: any number of coupons, sign-up fees, trials and shipping reconciled into one server-made transaction
+- Two-way subscription sync (cancel, pause, resume, past due) without echo loops; refunds both ways
+- Signed, replay-protected webhooks plus a server-side payment check on return; anti-tamper amount checks
+- Paddle invoices and customer portal (update card) in My Account; classic and block checkout; HPOS
+- WPCS-clean, unit and end-to-end tests, `npm run build:zip`
+
+[👉 Explore SmartPay for WooCommerce →](https://github.com/micro-decode/wp-smartpay-woo)
+
+---
+
 ## 🎯 What We Build
 
 We specialize in:
 
 ✅ **Marketplace Platforms** — Real-time, scalable services on-demand  
 ✅ **WordPress Ecosystems** — High-performance analytics and integrations  
+✅ **Payments** — Paddle Billing gateways with subscriptions for WooCommerce  
 ✅ **AI-Driven Automation** — Autonomous AI agent teams and task orchestration  
 ✅ **EdTech & Public-Sector Data** — Offline-first, bilingual education platforms  
 ✅ **Full-Stack Solutions** — From backend APIs to mobile apps and dashboards  
@@ -212,6 +232,7 @@ Each repository includes detailed documentation:
 - **Neeurn**: Setup guide, operations runbook, specs, architecture decisions
 - **Neeurn Marketing**: Content, pricing, deploy and browser-check guide
 - **Neeurn Staff Console**: Architecture, security controls and self-review, deploy guide
+- **SmartPay for WooCommerce**: research and plan (Paddle facts, event map, acceptance criteria), build guide, tests
 - **Shiksha Sutro**: Docker setup, requirement traceability, runbook, OpenAPI spec, analytics plan
 
 ---
@@ -230,7 +251,7 @@ We take security seriously:
 
 ## 📊 Organization Stats
 
-- **10 Active Repositories** across 6 products
+- **12 Active Repositories** across 7 products
 - **Multiple Production Services**
 - **Focus**: Real-world business solutions
 
@@ -256,6 +277,6 @@ Please refer to individual repositories for their specific licenses.
 
 **Built with ❤️ by the Micro-Decode Team**
 
-[GitHub Organization](https://github.com/micro-decode) · [SkillHub](https://github.com/micro-decode/skillhub-platform) · [StatPriv](https://github.com/micro-decode/statpriv) · [StatPriv Support](https://github.com/micro-decode/statpriv-support) · [Neeurn](https://github.com/micro-decode/autonomous-execution) · [neeurn.com](https://github.com/micro-decode/fastautonomi-marketing) · [Staff Console](https://github.com/micro-decode/neeurn-admin) · [Shiksha Sutro](https://github.com/micro-decode/student-management)
+[GitHub Organization](https://github.com/micro-decode) · [SkillHub](https://github.com/micro-decode/skillhub-platform) · [StatPriv](https://github.com/micro-decode/statpriv) · [StatPriv Support](https://github.com/micro-decode/statpriv-support) · [Neeurn](https://github.com/micro-decode/autonomous-execution) · [neeurn.com](https://github.com/micro-decode/fastautonomi-marketing) · [Staff Console](https://github.com/micro-decode/neeurn-admin) · [Shiksha Sutro](https://github.com/micro-decode/student-management) · [SmartPay for WooCommerce](https://github.com/micro-decode/wp-smartpay-woo)
 
 </div>
