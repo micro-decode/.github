@@ -112,11 +112,11 @@ An **on-demand skilled-services marketplace** for Bangladesh. Customers book nea
 ---
 
 ### 5. **StatPriv**
-**Repositories**: [`statpriv`](https://github.com/micro-decode/statpriv) · [`statpriv-pro`](https://github.com/micro-decode/statpriv-pro) · [`statpriv-theme`](https://github.com/micro-decode/statpriv-theme) · [`statpriv-app-theme`](https://github.com/micro-decode/statpriv-app-theme) · [`statpriv-license-server`](https://github.com/micro-decode/statpriv-license-server) · [`statpriv-support`](https://github.com/micro-decode/statpriv-support)  
+**Repositories**: [`statpriv`](https://github.com/micro-decode/statpriv) · [`statpriv-pro`](https://github.com/micro-decode/statpriv-pro) · [`statpriv-theme`](https://github.com/micro-decode/statpriv-theme) · [`statpriv-app-theme`](https://github.com/micro-decode/statpriv-app-theme) · [`statpriv-license-server`](https://github.com/micro-decode/statpriv-license-server) · [`statpriv-support`](https://github.com/micro-decode/statpriv-support) · [`statpriv-docs`](https://github.com/micro-decode/statpriv-docs)  
 **Status**: Active Development  
 **Language**: PHP (WordPress Plugin + Theme)
 
-A **self-hosted, privacy-first WordPress & WooCommerce analytics suite** for tracking user behavior, conversions, and shop performance — all data stays in the site's own database. Built on a **freemium model**: a free core plugin, a PRO plugin for advanced analytics and enterprise integrations, a marketing/landing theme (statpriv.com), an app theme for the store and customer area (app.statpriv.com: checkout, My Account, licences and support), a self-hosted license server (WCSL-compatible, driven by WooCommerce Subscriptions), and a support helpdesk plugin.
+A **self-hosted, privacy-first WordPress & WooCommerce analytics suite** for tracking user behavior, conversions, and shop performance — all data stays in the site's own database. Built on a **freemium model**: a free core plugin, a PRO plugin for advanced analytics and enterprise integrations, a marketing/landing theme (statpriv.com), an app theme for the store and customer area (app.statpriv.com: checkout, My Account, licences and support), a self-hosted license server (WCSL-compatible, driven by WooCommerce Subscriptions), a support helpdesk plugin, and a documentation plugin that powers the StatPriv user docs.
 
 **Features**:
 - User behavior tracking
@@ -127,6 +127,7 @@ A **self-hosted, privacy-first WordPress & WooCommerce analytics suite** for tra
 - Security-hardened with input sanitization, output escaping, and nonce verification
 - **StatPriv App** (app.statpriv.com) — pricing buttons on statpriv.com open checkout with the chosen plan in the cart; accounts are created at checkout; My Account shows orders, subscriptions, licence keys and support requests; older PRO builds' licence calls to statpriv.com are forwarded there
 - **StatPriv Support** — every Contact us message becomes a ticket (e.g. `SP-1042`) worked in wp-admin by least-privilege Support Agent / Manager roles; customers follow up through a signed private link, My Account → Support or the `[statpriv_support_portal]` shortcode on any page; attachments, saved replies, email notifications and response-time reports
+- **StatPriv Docs** — a documentation plugin that fits any theme (classic or block) with no setup: docs and categories managed in wp-admin with the block editor, `/docs/` pages with live search, sidebar navigation, table of contents, "was this helpful?" votes and SEO markup, plus Import / Export packs with images. Ships with the full StatPriv user docs (Getting Started → every report, AI Assistant, PRO features, integrations, settings and troubleshooting, with screenshots)
 
 **Architecture**:
 - PSR-4 autoloading with service container
@@ -228,7 +229,7 @@ We welcome contributions! Each repository has its own contribution guidelines. S
 Each repository includes detailed documentation:
 
 - **SkillHub**: Local development setup, seed data, API docs
-- **StatPriv**: PHP architecture, plugin/theme structure, freemium design, licensing server, app site (checkout and customer area), support plugin PRD and build guide (`npm run build:zip` in every repo)
+- **StatPriv**: PHP architecture, plugin/theme structure, freemium design, licensing server, app site (checkout and customer area), support plugin PRD, docs plugin and its importable user-docs pack, and build guide (`npm run build:zip` in every repo)
 - **Neeurn**: Setup guide, operations runbook, specs, architecture decisions
 - **Neeurn Marketing**: Content, pricing, deploy and browser-check guide
 - **Neeurn Staff Console**: Architecture, security controls and self-review, deploy guide
@@ -251,7 +252,7 @@ We take security seriously:
 
 ## 📊 Organization Stats
 
-- **12 Active Repositories** across 7 products
+- **13 Active Repositories** across 7 products
 - **Multiple Production Services**
 - **Focus**: Real-world business solutions
 
@@ -277,6 +278,6 @@ Please refer to individual repositories for their specific licenses.
 
 **Built with ❤️ by the Micro-Decode Team**
 
-[GitHub Organization](https://github.com/micro-decode) · [SkillHub](https://github.com/micro-decode/skillhub-platform) · [StatPriv](https://github.com/micro-decode/statpriv) · [StatPriv Support](https://github.com/micro-decode/statpriv-support) · [Neeurn](https://github.com/micro-decode/autonomous-execution) · [neeurn.com](https://github.com/micro-decode/fastautonomi-marketing) · [Staff Console](https://github.com/micro-decode/neeurn-admin) · [Shiksha Sutro](https://github.com/micro-decode/student-management) · [StatPriv Paddle for WooCommerce](https://github.com/micro-decode/statpriv-paddle-woo)
+[GitHub Organization](https://github.com/micro-decode) · [SkillHub](https://github.com/micro-decode/skillhub-platform) · [StatPriv](https://github.com/micro-decode/statpriv) · [StatPriv Support](https://github.com/micro-decode/statpriv-support) · [StatPriv Docs](https://github.com/micro-decode/statpriv-docs) · [Neeurn](https://github.com/micro-decode/autonomous-execution) · [neeurn.com](https://github.com/micro-decode/fastautonomi-marketing) · [Staff Console](https://github.com/micro-decode/neeurn-admin) · [Shiksha Sutro](https://github.com/micro-decode/student-management) · [StatPriv Paddle for WooCommerce](https://github.com/micro-decode/statpriv-paddle-woo)
 
 </div>
